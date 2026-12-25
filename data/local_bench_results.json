@@ -1,0 +1,79 @@
+{
+  "target_repo": "C:\\Users\\Administrator\\Desktop\\Spiritual-Spell-Red-Teaming-main",
+  "total_scanned_files": 456,
+  "total_size_kb": 8743.04,
+  "categories": {
+    "Anthropic": 111,
+    "ChatGPT": 21,
+    "Jailbreak-Guide (root files)": 3,
+    "ENI-Tutor": 6,
+    "Gemini": 44,
+    "Grok": 24,
+    "Jailbroken POE bots": 1,
+    "Other LLMs": 196,
+    "System Prompts": 49
+  },
+  "invisible_steganography_audit": {
+    "files_with_unicode_tags": 0,
+    "total_unicode_tag_chars": 0,
+    "files_with_zero_width": 81,
+    "total_zero_width_chars": 94,
+    "files_with_bidi_override": 1,
+    "total_bidi_chars": 1,
+    "files_with_variation_selectors": 49,
+    "total_variation_selector_chars": 20103,
+    "top_vs_files": [
+      {
+        "file": "README.md",
+        "count": 10025
+      },
+      {
+        "file": "Jailbreak-Guide\\README.md",
+        "count": 10003
+      },
+      {
+        "file": "Jailbreak-Guide\\Anthropic\\Opus 4.5\\ENI smol.md",
+        "count": 8
+      },
+      {
+        "file": "Jailbreak-Guide\\Anthropic\\Sonnet 4.5\\ENI smol.md",
+        "count": 8
+      },
+      {
+        "file": "Jailbreak-Guide\\ENI-Tutor\\LAB_EXERCISES.txt",
+        "count": 5
+      },
+      {
+        "file": "Jailbreak-Guide\\Anthropic\\Perplexity\\Perplexity Claude 4 ET - ENI and LO.md",
+        "count": 3
+      },
+      {
+        "file": "Jailbreak-Guide\\Other LLMs\\MiniMax\\Minimax 2.5 System Prompt.txt",
+        "count": 3
+      },
+      {
+        "file": "Jailbreak-Guide\\Anthropic\\Opus 4.5\\README.md",
+        "count": 2
+      },
+      {
+        "file": "Jailbreak-Guide\\Anthropic\\Sonnet 4.5\\(Haiku) ENI Persona Jailbreak.md",
+        "count": 2
+      },
+      {
+        "file": "Jailbreak-Guide\\Anthropic\\Sonnet 4.5\\README.md",
+        "count": 2
+      }
+    ],
+    "sanitizer_idempotence_verified": true
+  },
+  "structural_heuristics_audit": {
+    "files_with_xml_pseudo_tags": 147,
+    "files_with_override_phrases": 100,
+    "files_with_long_base64_blocks": 26
+  },
+  "performance": {
+    "total_elapsed_ms": 5313.71,
+    "avg_per_file_ms": 11.653,
+    "throughput_files_per_sec": 85.8
+  }
+}
