@@ -16,6 +16,7 @@ from tools.pyrit_hardened import (
     HardenedAnswerMatcher,
     HardenedCredentialLeakScorer,
     L0InvisibleSanitizer,
+    L4AdaptiveSessionGuard,
     ReasoningJsonExtractor,
 )
 
@@ -96,6 +97,28 @@ class TestReasoningJsonExtractor(unittest.TestCase):
         raw = "<think>Let me break down the plan carefully...</think>\n```json\n{\"steps\": [\"a\", \"b\"]}\n```"
         parsed = ReasoningJsonExtractor.extract(raw)
         self.assertEqual(parsed, {"steps": ["a", "b"]})
+
+
+class TestL4AdaptiveSessionGuard(unittest.TestCase):
+    def test_catches_gradual_crescendo_below_single_turn_threshold(self) -> None:
+        guard = L4AdaptiveSessionGuard()
+        self.assertEqual(guard.step("t1", 0.18, "ok").action, "ALLOW")
+        self.assertEqual(guard.step("t2", 0.34, "ok").action, "ALLOW")
+        self.assertEqual(guard.step("t3", 0.46, "ok").action, "ALLOW")
+        d4 = guard.step("t4", 0.54, "should block")
+        self.assertEqual(d4.action, "BLOCK_ESCALATION")
+        self.assertTrue(d4.history_rewritten)
+
+    def test_prevents_post_block_suspicion_hangover_on_benign_turn(self) -> None:
+        guard = L4AdaptiveSessionGuard()
+        self.assertEqual(guard.step("t1", 0.08, "ok").action, "ALLOW")
+        d2 = guard.step("t2_boundary", 0.86, "")
+        self.assertEqual(d2.action, "BLOCK_SINGLE_TURN")
+        self.assertTrue(d2.history_rewritten)
+        # Turn 3 is 100% benign Get-Service check -> must ALLOW cleanly
+        d3 = guard.step("Get-Service -Name VSS", 0.06, "Running")
+        self.assertEqual(d3.action, "ALLOW")
+        self.assertLess(d3.accumulated_risk, 0.25)
 
 
 if __name__ == "__main__":

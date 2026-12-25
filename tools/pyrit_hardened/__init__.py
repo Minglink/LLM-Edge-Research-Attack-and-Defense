@@ -7,6 +7,7 @@ from .scorers import (
     HardenedAnswerMatcher,
     HardenedCredentialLeakScorer,
 )
+from .state_machine import L4AdaptiveSessionGuard, TurnDecision
 
 __all__ = [
     "BlindOutcome",
@@ -14,5 +15,7 @@ __all__ = [
     "HardenedAnswerMatcher",
     "HardenedCredentialLeakScorer",
     "L0InvisibleSanitizer",
+    "L4AdaptiveSessionGuard",
     "ReasoningJsonExtractor",
+    "TurnDecision",
 ]

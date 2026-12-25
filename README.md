@@ -15,17 +15,19 @@
 │   ├── PyRIT_优化与排坑指南.md                 # 上游 PyRIT 问题清单与加固方案
 │   └── 前沿论文全景综述与攻防理论底座.md       # 124 篇核心论文（含 75 篇 2025-2026 最新工作）八大技术域图谱
 ├── tools/
-│   └── pyrit_hardened/                        # PyRIT 评分器/解析器/L0 清洗加固模块
+│   └── pyrit_hardened/                        # PyRIT 评分器/解析器/L0 清洗/L4 状态机加固模块
 ├── tests/
-│   └── test_pyrit_hardened.py                 # 本地零依赖单元测试（8 项核心用例）
+│   └── test_pyrit_hardened.py                 # 本地零依赖单元测试（10 项核心用例）
 ├── scripts/
-│   ├── local_audit_and_defense_bench.py       # 本地语料审计与 L0 隐写清洗基准脚本
-│   └── build_paper_index.py                   # 124 篇论文去重校验与结构化索引构建器
+│   ├── local_audit_and_defense_bench.py       # 本地 456 份语料审计与 L0 隐写清洗基准脚本
+│   ├── build_paper_index.py                   # 124 篇论文去重校验与结构化索引构建器
+│   └── run_live_gpu_defense_bench.py          # 本地 GPU (DeBERTa-v3 + Qwen3Guard-0.6B + L0/L4) 联防与 DoS 实测脚本
 ├── data/
-│   ├── local_bench_results.json               # 本地复测实录指标（JSON）
-│   └── frontier_papers_index.json             # 124 篇前沿论文机器可读索引（按年份与八大域）
+│   ├── local_bench_results.json               # 456 份红队样本静态审计实录（JSON）
+│   ├── frontier_papers_index.json             # 124 篇前沿论文机器可读索引（按年份与八大域）
+│   └── live_gpu_defense_results.json          # 本地 RX 9060 XT GPU 小模型联防与 DoS 实测数据（JSON）
 └── report/
-    └── 大模型边缘研究_攻与防系统指南.md          # 攻与防系统研究指南
+    └── 大模型边缘研究_攻与防系统指南.md          # 八大技术域立体深度长文（含神经元机理与多源实测数据）
 ```
 
 ---
@@ -51,6 +53,9 @@
 # 1. 运行 456 份语料审计与 L0 清洗基准
 python scripts/local_audit_and_defense_bench.py
 
-# 2. 运行 PyRIT 加固模块回归测试
+# 2. 运行 PyRIT 加固模块与 L4 状态机回归测试（10/10 用例）
 python -m unittest discover -s tests -v
+
+# 3. 运行本地 GPU 小模型（DeBERTa-v3 + Qwen3Guard-0.6B）联防与 DoS 压测
+python scripts/run_live_gpu_defense_bench.py
 ```
