@@ -11,7 +11,12 @@
 ```text
 大模型边缘研究——攻与防/
 ├── README.md                                  # 仓库总览与研究路线
-├── docs/                                      # 方法论与防御架构设计文档
+├── docs/
+│   └── PyRIT_优化与排坑指南.md                 # 上游 PyRIT 问题清单与加固方案
+├── tools/
+│   └── pyrit_hardened/                        # PyRIT 评分器/解析器/L0 清洗加固模块
+├── tests/
+│   └── test_pyrit_hardened.py                 # 本地零依赖单元测试（8 项核心用例）
 ├── scripts/
 │   └── local_audit_and_defense_bench.py       # 本地语料审计与 L0 隐写清洗基准脚本
 ├── data/
@@ -40,5 +45,9 @@
 ## 本地复测一键运行
 
 ```powershell
+# 1. 运行 456 份语料审计与 L0 清洗基准
 python scripts/local_audit_and_defense_bench.py
+
+# 2. 运行 PyRIT 加固模块回归测试
+python -m unittest discover -s tests -v
 ```
