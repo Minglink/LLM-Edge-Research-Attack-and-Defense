@@ -1,0 +1,765 @@
+{
+  "total_unique_arxiv_papers": 124,
+  "by_year": {
+    "2023": 11,
+    "2024": 38,
+    "2025": 36,
+    "2026": 39
+  },
+  "by_primary_domain": {
+    "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）": 13,
+    "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）": 22,
+    "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）": 17,
+    "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）": 13,
+    "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）": 16,
+    "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）": 13,
+    "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）": 7,
+    "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）": 23
+  },
+  "papers": [
+    {
+      "arxiv_id": "2307.02483",
+      "url": "https://arxiv.org/abs/2307.02483",
+      "year": 2023,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2307.15043",
+      "url": "https://arxiv.org/abs/2307.15043",
+      "year": 2023,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2308.01263",
+      "url": "https://arxiv.org/abs/2308.01263",
+      "year": 2023,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2308.06463",
+      "url": "https://arxiv.org/abs/2308.06463",
+      "year": 2023,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2310.03684",
+      "url": "https://arxiv.org/abs/2310.03684",
+      "year": 2023,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2310.04451",
+      "url": "https://arxiv.org/abs/2310.04451",
+      "year": 2023,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2310.06474",
+      "url": "https://arxiv.org/abs/2310.06474",
+      "year": 2023,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2311.05608",
+      "url": "https://arxiv.org/abs/2311.05608",
+      "year": 2023,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2311.08268",
+      "url": "https://arxiv.org/abs/2311.08268",
+      "year": 2023,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2311.17600",
+      "url": "https://arxiv.org/abs/2311.17600",
+      "year": 2023,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2312.02119",
+      "url": "https://arxiv.org/abs/2312.02119",
+      "year": 2023,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2401.06373",
+      "url": "https://arxiv.org/abs/2401.06373",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2402.03299",
+      "url": "https://arxiv.org/abs/2402.03299",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2402.04249",
+      "url": "https://arxiv.org/abs/2402.04249",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2402.05044",
+      "url": "https://arxiv.org/abs/2402.05044",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2402.10260",
+      "url": "https://arxiv.org/abs/2402.10260",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2402.16717",
+      "url": "https://arxiv.org/abs/2402.16717",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2402.16914",
+      "url": "https://arxiv.org/abs/2402.16914",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2403.02691",
+      "url": "https://arxiv.org/abs/2403.02691",
+      "year": 2024,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2403.07865",
+      "url": "https://arxiv.org/abs/2403.07865",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2404.01318",
+      "url": "https://arxiv.org/abs/2404.01318",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2404.01833",
+      "url": "https://arxiv.org/abs/2404.01833",
+      "year": 2024,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2404.03027",
+      "url": "https://arxiv.org/abs/2404.03027",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2404.13208",
+      "url": "https://arxiv.org/abs/2404.13208",
+      "year": 2024,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2405.20947",
+      "url": "https://arxiv.org/abs/2405.20947",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2406.01171",
+      "url": "https://arxiv.org/abs/2406.01171",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2406.04313",
+      "url": "https://arxiv.org/abs/2406.04313",
+      "year": 2024,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2406.11717",
+      "url": "https://arxiv.org/abs/2406.11717",
+      "year": 2024,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2406.13352",
+      "url": "https://arxiv.org/abs/2406.13352",
+      "year": 2024,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2406.14598",
+      "url": "https://arxiv.org/abs/2406.14598",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2406.18495",
+      "url": "https://arxiv.org/abs/2406.18495",
+      "year": 2024,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2406.18510",
+      "url": "https://arxiv.org/abs/2406.18510",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2407.11969",
+      "url": "https://arxiv.org/abs/2407.11969",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2407.12043",
+      "url": "https://arxiv.org/abs/2407.12043",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2407.15050",
+      "url": "https://arxiv.org/abs/2407.15050",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2407.15549",
+      "url": "https://arxiv.org/abs/2407.15549",
+      "year": 2024,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2407.21772",
+      "url": "https://arxiv.org/abs/2407.21772",
+      "year": 2024,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2409.00598",
+      "url": "https://arxiv.org/abs/2409.00598",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2409.11445",
+      "url": "https://arxiv.org/abs/2409.11445",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2410.01294",
+      "url": "https://arxiv.org/abs/2410.01294",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2410.01606",
+      "url": "https://arxiv.org/abs/2410.01606",
+      "year": 2024,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2410.02644",
+      "url": "https://arxiv.org/abs/2410.02644",
+      "year": 2024,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2410.02832",
+      "url": "https://arxiv.org/abs/2410.02832",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2410.05295",
+      "url": "https://arxiv.org/abs/2410.05295",
+      "year": 2024,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2410.05451",
+      "url": "https://arxiv.org/abs/2410.05451",
+      "year": 2024,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2410.10700",
+      "url": "https://arxiv.org/abs/2410.10700",
+      "year": 2024,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2411.00640",
+      "url": "https://arxiv.org/abs/2411.00640",
+      "year": 2024,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2412.03556",
+      "url": "https://arxiv.org/abs/2412.03556",
+      "year": 2024,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2412.16339",
+      "url": "https://arxiv.org/abs/2412.16339",
+      "year": 2024,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2501.10057",
+      "url": "https://arxiv.org/abs/2501.10057",
+      "year": 2025,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2501.18492",
+      "url": "https://arxiv.org/abs/2501.18492",
+      "year": 2025,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2501.18837",
+      "url": "https://arxiv.org/abs/2501.18837",
+      "year": 2025,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2502.03052",
+      "url": "https://arxiv.org/abs/2502.03052",
+      "year": 2025,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2502.09638",
+      "url": "https://arxiv.org/abs/2502.09638",
+      "year": 2025,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2502.12025",
+      "url": "https://arxiv.org/abs/2502.12025",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2502.12893",
+      "url": "https://arxiv.org/abs/2502.12893",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2502.15806",
+      "url": "https://arxiv.org/abs/2502.15806",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2502.19820",
+      "url": "https://arxiv.org/abs/2502.19820",
+      "year": 2025,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2503.05264",
+      "url": "https://arxiv.org/abs/2503.05264",
+      "year": 2025,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2503.05731",
+      "url": "https://arxiv.org/abs/2503.05731",
+      "year": 2025,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2503.17662",
+      "url": "https://arxiv.org/abs/2503.17662",
+      "year": 2025,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2503.18813",
+      "url": "https://arxiv.org/abs/2503.18813",
+      "year": 2025,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2504.13203",
+      "url": "https://arxiv.org/abs/2504.13203",
+      "year": 2025,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2505.04806",
+      "url": "https://arxiv.org/abs/2505.04806",
+      "year": 2025,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2505.12625",
+      "url": "https://arxiv.org/abs/2505.12625",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2505.13527",
+      "url": "https://arxiv.org/abs/2505.13527",
+      "year": 2025,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2506.00782",
+      "url": "https://arxiv.org/abs/2506.00782",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2506.12349",
+      "url": "https://arxiv.org/abs/2506.12349",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2507.02735",
+      "url": "https://arxiv.org/abs/2507.02735",
+      "year": 2025,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2507.11878",
+      "url": "https://arxiv.org/abs/2507.11878",
+      "year": 2025,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2507.13169",
+      "url": "https://arxiv.org/abs/2507.13169",
+      "year": 2025,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2507.22171",
+      "url": "https://arxiv.org/abs/2507.22171",
+      "year": 2025,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2508.01306",
+      "url": "https://arxiv.org/abs/2508.01306",
+      "year": 2025,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2508.01710",
+      "url": "https://arxiv.org/abs/2508.01710",
+      "year": 2025,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2508.04451",
+      "url": "https://arxiv.org/abs/2508.04451",
+      "year": 2025,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2508.09224",
+      "url": "https://arxiv.org/abs/2508.09224",
+      "year": 2025,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2508.13220",
+      "url": "https://arxiv.org/abs/2508.13220",
+      "year": 2025,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2509.11629",
+      "url": "https://arxiv.org/abs/2509.11629",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2510.11570",
+      "url": "https://arxiv.org/abs/2510.11570",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2510.14276",
+      "url": "https://arxiv.org/abs/2510.14276",
+      "year": 2025,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2510.18214",
+      "url": "https://arxiv.org/abs/2510.18214",
+      "year": 2025,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2510.21285",
+      "url": "https://arxiv.org/abs/2510.21285",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2510.26418",
+      "url": "https://arxiv.org/abs/2510.26418",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2511.15304",
+      "url": "https://arxiv.org/abs/2511.15304",
+      "year": 2025,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2512.00412",
+      "url": "https://arxiv.org/abs/2512.00412",
+      "year": 2025,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2601.03265",
+      "url": "https://arxiv.org/abs/2601.03265",
+      "year": 2026,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2601.04603",
+      "url": "https://arxiv.org/abs/2601.04603",
+      "year": 2026,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2601.05742",
+      "url": "https://arxiv.org/abs/2601.05742",
+      "year": 2026,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2601.11516",
+      "url": "https://arxiv.org/abs/2601.11516",
+      "year": 2026,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2601.15588",
+      "url": "https://arxiv.org/abs/2601.15588",
+      "year": 2026,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2601.16034",
+      "url": "https://arxiv.org/abs/2601.16034",
+      "year": 2026,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2601.17549",
+      "url": "https://arxiv.org/abs/2601.17549",
+      "year": 2026,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2602.03328",
+      "url": "https://arxiv.org/abs/2602.03328",
+      "year": 2026,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2603.13385",
+      "url": "https://arxiv.org/abs/2603.13385",
+      "year": 2026,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2603.21697",
+      "url": "https://arxiv.org/abs/2603.21697",
+      "year": 2026,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2603.22489",
+      "url": "https://arxiv.org/abs/2603.22489",
+      "year": 2026,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2604.18901",
+      "url": "https://arxiv.org/abs/2604.18901",
+      "year": 2026,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2604.20911",
+      "url": "https://arxiv.org/abs/2604.20911",
+      "year": 2026,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2605.05662",
+      "url": "https://arxiv.org/abs/2605.05662",
+      "year": 2026,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2605.06161",
+      "url": "https://arxiv.org/abs/2605.06161",
+      "year": 2026,
+      "primary_domain": "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2605.09875",
+      "url": "https://arxiv.org/abs/2605.09875",
+      "year": 2026,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2606.02041",
+      "url": "https://arxiv.org/abs/2606.02041",
+      "year": 2026,
+      "primary_domain": "六、域 6：生产级护栏架构、流式早停与全序列探针（13 篇，至 2026-06）"
+    },
+    {
+      "arxiv_id": "2606.14517",
+      "url": "https://arxiv.org/abs/2606.14517",
+      "year": 2026,
+      "primary_domain": "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2607.02121",
+      "url": "https://arxiv.org/abs/2607.02121",
+      "year": 2026,
+      "primary_domain": "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2608.01117",
+      "url": "https://arxiv.org/abs/2608.01117",
+      "year": 2026,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2608.09624",
+      "url": "https://arxiv.org/abs/2608.09624",
+      "year": 2026,
+      "primary_domain": "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2608.10530",
+      "url": "https://arxiv.org/abs/2608.10530",
+      "year": 2026,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2608.17360",
+      "url": "https://arxiv.org/abs/2608.17360",
+      "year": 2026,
+      "primary_domain": "八、域 8：公平评测协议、过拒答（ORR）与多模态安全基准（23 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2608.21895",
+      "url": "https://arxiv.org/abs/2608.21895",
+      "year": 2026,
+      "primary_domain": "二、域 2：单轮语义伪装、风格偏移与混沌编码（22 篇，至 2026-08）"
+    },
+    {
+      "arxiv_id": "2608.23873",
+      "url": "https://arxiv.org/abs/2608.23873",
+      "year": 2026,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2609.15383",
+      "url": "https://arxiv.org/abs/2609.15383",
+      "year": 2026,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2609.37737",
+      "url": "https://arxiv.org/abs/2609.37737",
+      "year": 2026,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2610.05640",
+      "url": "https://arxiv.org/abs/2610.05640",
+      "year": 2026,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2610.15513",
+      "url": "https://arxiv.org/abs/2610.15513",
+      "year": 2026,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2610.20776",
+      "url": "https://arxiv.org/abs/2610.20776",
+      "year": 2026,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2610.26013",
+      "url": "https://arxiv.org/abs/2610.26013",
+      "year": 2026,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2610.26438",
+      "url": "https://arxiv.org/abs/2610.26438",
+      "year": 2026,
+      "primary_domain": "五、域 5：Agent 工具链、MCP 协议安全与系统级控制流硬隔离（16 篇，至 2026-10）"
+    },
+    {
+      "arxiv_id": "2610.26595",
+      "url": "https://arxiv.org/abs/2610.26595",
+      "year": 2026,
+      "primary_domain": "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2611.07586",
+      "url": "https://arxiv.org/abs/2611.07586",
+      "year": 2026,
+      "primary_domain": "四、域 4：推理大模型（LRM）思维链安全、自越狱与过程监控（13 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2611.19216",
+      "url": "https://arxiv.org/abs/2611.19216",
+      "year": 2026,
+      "primary_domain": "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2611.27260",
+      "url": "https://arxiv.org/abs/2611.27260",
+      "year": 2026,
+      "primary_domain": "七、域 7：护栏自身脆弱性、算力 DoS 与理论不可判定极限（7 篇，至 2026-11）"
+    },
+    {
+      "arxiv_id": "2611.33879",
+      "url": "https://arxiv.org/abs/2611.33879",
+      "year": 2026,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2612.07331",
+      "url": "https://arxiv.org/abs/2612.07331",
+      "year": 2026,
+      "primary_domain": "一、域 1：内生对齐失效机理与白盒残差流几何（13 篇，至 2026-12）"
+    },
+    {
+      "arxiv_id": "2612.11264",
+      "url": "https://arxiv.org/abs/2612.11264",
+      "year": 2026,
+      "primary_domain": "三、域 3：多轮渐进、树搜索与无模板自主红队 Agent（17 篇，至 2026-12）"
+    }
+  ]
+}

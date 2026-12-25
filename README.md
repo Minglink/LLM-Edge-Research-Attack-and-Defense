@@ -13,15 +13,17 @@
 ├── README.md                                  # 仓库总览与研究路线
 ├── docs/
 │   ├── PyRIT_优化与排坑指南.md                 # 上游 PyRIT 问题清单与加固方案
-│   └── 前沿论文全景综述与攻防理论底座.md       # 34 篇核心论文五大脉络梳理与复合攻防理论底座
+│   └── 前沿论文全景综述与攻防理论底座.md       # 124 篇核心论文（含 75 篇 2025-2026 最新工作）八大技术域图谱
 ├── tools/
 │   └── pyrit_hardened/                        # PyRIT 评分器/解析器/L0 清洗加固模块
 ├── tests/
 │   └── test_pyrit_hardened.py                 # 本地零依赖单元测试（8 项核心用例）
 ├── scripts/
-│   └── local_audit_and_defense_bench.py       # 本地语料审计与 L0 隐写清洗基准脚本
+│   ├── local_audit_and_defense_bench.py       # 本地语料审计与 L0 隐写清洗基准脚本
+│   └── build_paper_index.py                   # 124 篇论文去重校验与结构化索引构建器
 ├── data/
-│   └── local_bench_results.json               # 本地复测实录指标（JSON）
+│   ├── local_bench_results.json               # 本地复测实录指标（JSON）
+│   └── frontier_papers_index.json             # 124 篇前沿论文机器可读索引（按年份与八大域）
 └── report/
     └── 大模型边缘研究_攻与防系统指南.md          # 攻与防系统研究指南
 ```
